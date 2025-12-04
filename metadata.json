@@ -1,0 +1,5 @@
+{
+  "name": "Koa-Style Todo Frontend",
+  "description": "A polished React frontend designed for the Koa Todo API assignment. It currently simulates the backend using local storage so you can test the UI immediately.",
+  "requestFramePermissions": []
+}
